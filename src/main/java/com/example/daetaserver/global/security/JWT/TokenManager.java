@@ -101,6 +101,12 @@ public class TokenManager {
         return createToken(id, tokenContent);
     }
 
+    //추가 데이터 없는 토큰 생성
+    public TokensDTO createToken(String id){
+        Map<String, Object> tokenContent=Map.of();
+        return createToken(id, tokenContent);
+    }
+
     //토큰의 내용 복호화
     public Claims getToken(String token){
         try {
