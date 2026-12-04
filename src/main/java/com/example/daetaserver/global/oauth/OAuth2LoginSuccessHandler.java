@@ -1,4 +1,4 @@
-package com.example.daetaserver.global.config;
+package com.example.daetaserver.global.oauth;
 
 import com.example.daetaserver.global.common.TokensDTO;
 import com.example.daetaserver.global.security.JWT.TokenManager;

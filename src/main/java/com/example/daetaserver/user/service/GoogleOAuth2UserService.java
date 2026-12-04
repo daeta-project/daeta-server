@@ -1,5 +1,7 @@
 package com.example.daetaserver.user.service;
 
+import com.example.daetaserver.global.error.CustomException;
+import com.example.daetaserver.global.error.ErrorCode;
 import com.example.daetaserver.user.User;
 import com.example.daetaserver.user.UserRepository;
 import lombok.RequiredArgsConstructor;
@@ -44,6 +46,9 @@ public class GoogleOAuth2UserService
         String name =
                 (String) attributes.get("name");
 
+        if(name.length()>20){
+            throw new CustomException(ErrorCode.LONG_NAME);
+        }
         // 3. 기존 회원 조회
         User user = userRepository
                 .findByProviderAndProviderId(

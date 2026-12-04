@@ -1,9 +1,10 @@
 package com.example.daetaserver.global.config;
 
+import com.example.daetaserver.global.oauth.OAuth2LoginFailureHandler;
+import com.example.daetaserver.global.oauth.OAuth2LoginSuccessHandler;
 import com.example.daetaserver.global.security.JwtAuthenticationFilter;
 import com.example.daetaserver.user.service.GoogleOAuth2UserService;
 import lombok.RequiredArgsConstructor;
-import org.apache.tomcat.util.file.ConfigurationSource;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
@@ -29,6 +30,8 @@ public class SecurityConfig {
     private final GoogleOAuth2UserService googleOAuth2UserService;
 
     private final OAuth2LoginSuccessHandler oAuth2LoginSuccessHandler;
+
+    private final OAuth2LoginFailureHandler oAuth2LoginFailureHandler;
 
     @Bean
     public PasswordEncoder passwordEncoder(){
@@ -59,9 +62,8 @@ public class SecurityConfig {
                                 )
                         )
 
-                        .successHandler(
-                                oAuth2LoginSuccessHandler
-                        )
+                        .successHandler(oAuth2LoginSuccessHandler)
+                        .failureHandler(oAuth2LoginFailureHandler)
                 )
                 .sessionManagement(session -> session
                         .sessionCreationPolicy(
