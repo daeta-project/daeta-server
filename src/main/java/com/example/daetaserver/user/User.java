@@ -35,6 +35,12 @@ public class User {
 
     private String profileUrl;
 
+    @Column(nullable = false)
+    private String provider;
+
+    @Column(nullable = false, unique = true)
+    private String providerId;
+
     @CreatedDate
     @Column(name = "createdAt", nullable = false, updatable = false)
     private LocalDateTime createdAt; // 생성 날짜
