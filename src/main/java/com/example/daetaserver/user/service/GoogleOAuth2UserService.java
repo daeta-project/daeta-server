@@ -9,6 +9,7 @@ import lombok.RequiredArgsConstructor;
 import org.springframework.security.oauth2.client.userinfo.DefaultOAuth2UserService;
 import org.springframework.security.oauth2.client.userinfo.OAuth2UserRequest;
 import org.springframework.security.oauth2.core.OAuth2AuthenticationException;
+import org.springframework.security.oauth2.core.OAuth2Error;
 import org.springframework.security.oauth2.core.user.OAuth2User;
 
 import org.springframework.stereotype.Service;
@@ -46,29 +47,45 @@ public class GoogleOAuth2UserService
         String name =
                 (String) attributes.get("name");
 
-        if(name.length()>20){
-            throw new CustomException(ErrorCode.LONG_NAME);
+        try{
+            if (name.length() > 20) {
+                throw new CustomException(ErrorCode.LONG_NAME);
+            }
+            // 3. 기존 회원 조회
+            User user = userRepository
+                    .findByProviderAndProviderId(
+                            "google",
+                            providerId
+                    )
+                    .orElseGet(() -> {
+
+                        // 4. 신규 회원가입
+                        User newUser = User.builder()
+                                .email(email)
+                                .name(name)
+                                .provider("google")
+                                .providerId(providerId)
+                                .build();
+
+                        return userRepository.save(newUser);
+                    });
+
+            // 5. OAuth2 인증 객체 반환
+            return oAuth2User;
+        } catch (CustomException e) {
+
+            OAuth2Error oauth2Error = new OAuth2Error(
+                    e.getErrorCode().name(),
+                    e.getMessage(),
+                    null
+            );
+
+            throw new OAuth2AuthenticationException(
+                    oauth2Error,
+                    e.getMessage(),
+                    e
+            );
         }
-        // 3. 기존 회원 조회
-        User user = userRepository
-                .findByProviderAndProviderId(
-                        "google",
-                        providerId
-                )
-                .orElseGet(() -> {
 
-                    // 4. 신규 회원가입
-                    User newUser = User.builder()
-                            .email(email)
-                            .name(name)
-                            .provider("google")
-                            .providerId(providerId)
-                            .build();
-
-                    return userRepository.save(newUser);
-                });
-
-        // 5. OAuth2 인증 객체 반환
-        return oAuth2User;
     }
 }
