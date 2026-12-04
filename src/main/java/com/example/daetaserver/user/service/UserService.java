@@ -1,13 +1,13 @@
-package com.example.daetaserver.user;
+package com.example.daetaserver.user.service;
 
 import com.example.daetaserver.global.error.CustomException;
 import com.example.daetaserver.global.error.ErrorCode;
 import com.example.daetaserver.global.security.JWT.TokenManager;
+import com.example.daetaserver.user.User;
+import com.example.daetaserver.user.UserRepository;
 import com.example.daetaserver.user.presentation.dto.ReadUserDTO;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
-import org.springframework.context.annotation.DependsOn;
-import org.springframework.transaction.annotation.Transactional;
 
 @RequiredArgsConstructor
 @Service

@@ -9,9 +9,10 @@ import org.springframework.http.HttpStatus;
 public enum ErrorCode {
     ERROR_AI_API(HttpStatus.BAD_GATEWAY, "ai와의 통신 중 오류 발생"),
 
-    DELETE_USER(HttpStatus.FORBIDDEN, "삭제된 유저 정보"),
+    DELETE_USER(HttpStatus.FORBIDDEN, "삭제된 유저 정보입니다"),
 
     NOT_FOUND_USER(HttpStatus.NOT_FOUND, "해당하는 유저를 찾을 수 없습니다"),
+    LONG_NAME(HttpStatus.CONFLICT, "이름이 너무 깁니다"),
 
     EXIST_CHATROOM(HttpStatus.CONFLICT, "이미 존재하는 채팅방이 있습니다"),
     NOT_FOUND_CHATROOM(HttpStatus.NOT_FOUND, "해당하는 채팅방을 찾을 수 없습니다"),
