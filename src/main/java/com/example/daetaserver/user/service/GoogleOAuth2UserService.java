@@ -1,5 +1,7 @@
-package com.example.daetaserver.user;
+package com.example.daetaserver.user.service;
 
+import com.example.daetaserver.user.User;
+import com.example.daetaserver.user.UserRepository;
 import lombok.RequiredArgsConstructor;
 
 import org.springframework.security.oauth2.client.userinfo.DefaultOAuth2UserService;
