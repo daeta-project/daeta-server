@@ -70,6 +70,9 @@ public class GoogleOAuth2UserService
                         return userRepository.save(newUser);
                     });
 
+            if (user.getDeleteAt()!=null){
+                throw new CustomException(ErrorCode.DELETE_USER);
+            }
             // 5. OAuth2 인증 객체 반환
             return oAuth2User;
         } catch (CustomException e) {
