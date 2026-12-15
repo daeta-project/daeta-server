@@ -2,6 +2,7 @@ package com.example.daetaserver.chat;
 
 import com.example.daetaserver.chatroom.Chatroom;
 import jakarta.persistence.*;
+import jakarta.validation.constraints.Size;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Getter;
@@ -21,6 +22,7 @@ public class Chat {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     Long id;
 
+    @Size(max = 400)
     @Column(nullable = false)
     String content;
 
