@@ -19,7 +19,7 @@ import java.util.UUID;
 public class Chat {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    String id;
+    Long id;
 
     @Column(nullable = false)
     String content;
