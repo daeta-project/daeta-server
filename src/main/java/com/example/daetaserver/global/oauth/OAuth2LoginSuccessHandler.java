@@ -75,7 +75,11 @@ public class OAuth2LoginSuccessHandler
                         "memberId": "%s"
                     }
                 }
-                """.formatted(tokensDTO.accessToken(), tokensDTO.refreshToken(), user.getId())
+                """.formatted(
+                        tokensDTO.accessToken(),
+                        tokensDTO.refreshToken(),
+                        user.getId()
+                )
         );
     }
 }
