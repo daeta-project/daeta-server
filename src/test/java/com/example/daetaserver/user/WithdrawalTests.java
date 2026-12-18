@@ -27,6 +27,7 @@ class WithdrawalTests {
 
     private User user(String id, LocalDateTime deletedAt) {
         User user = User.builder().id(id).name(id).email(id + "@example.test")
+                .provider("google").providerId(id)
                 .createdAt(LocalDateTime.of(2025, 1, 1, 0, 0)).deleteAt(deletedAt).build();
         entityManager.persist(user);
         return user;
