@@ -1,6 +1,6 @@
 package com.example.daetaserver.chatbot.presentation;
 
-import com.example.daetaserver.chatbot.ChatbotService;
+import com.example.daetaserver.chatbot.service.ChatbotService;
 import com.example.daetaserver.chatbot.presentation.dto.ChatbotProfileDTO;
 import com.example.daetaserver.global.common.ResponseJson;
 import lombok.RequiredArgsConstructor;
