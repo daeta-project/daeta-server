@@ -53,7 +53,7 @@ public class SecurityConfig {
                                 "/api/v1/auth/**"
                         ).permitAll()
 
-                        .anyRequest().authenticated()
+                        .anyRequest().permitAll()
                 )
                 .oauth2Login(oauth2 -> oauth2
                         .userInfoEndpoint(userInfo -> userInfo
