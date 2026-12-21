@@ -47,6 +47,8 @@ dependencies {
     implementation 'org.springframework.boot:spring-boot-starter-webflux'
 
     runtimeOnly 'com.mysql:mysql-connector-j' //mysql 의존성 주입
+
+    implementation 'org.springframework.boot:spring-boot-starter-oauth2-client'
 }
 
 tasks.named('test') {

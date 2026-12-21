@@ -8,7 +8,6 @@ import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
-import org.springframework.data.annotation.CreatedDate;
 
 import java.time.LocalDateTime;
 import java.util.UUID;
@@ -35,7 +34,12 @@ public class User {
 
     private String profileUrl;
 
-    @CreatedDate
+    @Column(nullable = false)
+    private String provider;
+
+    @Column(nullable = false, unique = true)
+    private String providerId;
+
     @Column(name = "createdAt", nullable = false, updatable = false)
     private LocalDateTime createdAt; // 생성 날짜
 

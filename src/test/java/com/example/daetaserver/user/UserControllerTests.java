@@ -1,6 +1,7 @@
 package com.example.daetaserver.user;
 
 import com.example.daetaserver.user.presentation.UserController;
+import com.example.daetaserver.user.service.UserService;
 import org.junit.jupiter.api.Test;
 import org.springframework.test.web.servlet.setup.MockMvcBuilders;
 
