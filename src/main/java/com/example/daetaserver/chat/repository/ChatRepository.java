@@ -1,7 +1,7 @@
-package com.example.daetaserver.chat;
+package com.example.daetaserver.chat.repository;
 
+import com.example.daetaserver.chat.entity.Chat;
 import com.example.daetaserver.chat.presentation.dto.ReadChatDTO;
-import com.example.daetaserver.chatroom.Chatroom;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.time.LocalDateTime;

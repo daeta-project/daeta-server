@@ -1,6 +1,5 @@
-package com.example.daetaserver.chat;
+package com.example.daetaserver.chat.entity;
 
-import com.example.daetaserver.chatroom.Chatroom;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.Size;
 import lombok.AllArgsConstructor;
@@ -10,7 +9,6 @@ import lombok.NoArgsConstructor;
 import org.springframework.data.annotation.CreatedDate;
 
 import java.time.LocalDateTime;
-import java.util.UUID;
 
 @Entity
 @Builder

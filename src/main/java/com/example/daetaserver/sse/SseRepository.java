@@ -1,10 +1,10 @@
 package com.example.daetaserver.sse;
 
-import com.example.daetaserver.chat.Chat;
-import com.example.daetaserver.chat.ChatRepository;
-import com.example.daetaserver.chat.Sender;
-import com.example.daetaserver.chatroom.Chatroom;
-import com.example.daetaserver.chatroom.ChatroomRepository;
+import com.example.daetaserver.chat.entity.Chat;
+import com.example.daetaserver.chat.repository.ChatRepository;
+import com.example.daetaserver.chat.entity.Sender;
+import com.example.daetaserver.chat.entity.Chatroom;
+import com.example.daetaserver.chat.repository.ChatroomRepository;
 import com.example.daetaserver.global.error.CustomException;
 import com.example.daetaserver.global.error.ErrorCode;
 import lombok.RequiredArgsConstructor;

@@ -1,18 +1,18 @@
-package com.example.daetaserver.chatroom;
+package com.example.daetaserver.chat.service;
 
-import com.example.daetaserver.chat.Chat;
-import com.example.daetaserver.chat.ChatRepository;
-import com.example.daetaserver.chat.Sender;
+import com.example.daetaserver.chat.repository.ChatRepository;
+import com.example.daetaserver.chat.entity.Chatroom;
 import com.example.daetaserver.chat.presentation.dto.ReadChatDTO;
-import com.example.daetaserver.chatbot.ChatbotRepository;
-import com.example.daetaserver.chatroom.presentation.dto.DeleteChatDTO;
-import com.example.daetaserver.chatroom.presentation.dto.SendMessageDTO;
+import com.example.daetaserver.chat.repository.ChatroomRepository;
+import com.example.daetaserver.chatbot.repository.ChatbotRepository;
+import com.example.daetaserver.chat.presentation.dto.DeleteChatDTO;
+import com.example.daetaserver.chat.presentation.dto.SendMessageDTO;
 import com.example.daetaserver.global.error.CustomException;
 import com.example.daetaserver.global.error.ErrorCode;
 import com.example.daetaserver.global.security.JWT.TokenManager;
 import com.example.daetaserver.sse.SseClientService;
-import com.example.daetaserver.user.User;
-import com.example.daetaserver.user.UserRepository;
+import com.example.daetaserver.user.entity.User;
+import com.example.daetaserver.user.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 

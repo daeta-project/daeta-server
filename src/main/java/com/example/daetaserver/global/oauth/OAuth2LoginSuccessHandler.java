@@ -3,8 +3,8 @@ package com.example.daetaserver.global.oauth;
 import com.example.daetaserver.global.common.TokensDTO;
 import com.example.daetaserver.global.error.ErrorCode;
 import com.example.daetaserver.global.security.JWT.TokenManager;
-import com.example.daetaserver.user.User;
-import com.example.daetaserver.user.UserRepository;
+import com.example.daetaserver.user.entity.User;
+import com.example.daetaserver.user.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 
 import org.springframework.security.core.Authentication;

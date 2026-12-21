@@ -1,4 +1,4 @@
-package com.example.daetaserver.chat;
+package com.example.daetaserver.chat.entity;
 
 public enum Sender {
     CHATBOT,

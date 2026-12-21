@@ -4,6 +4,7 @@ import com.example.daetaserver.deleteUser.DeleteUser;
 import com.example.daetaserver.global.error.CustomException;
 import com.example.daetaserver.global.error.ErrorCode;
 import com.example.daetaserver.global.security.JWT.TokenManager;
+import com.example.daetaserver.user.entity.User;
 import com.example.daetaserver.user.service.UserService;
 import jakarta.persistence.EntityManager;
 import org.junit.jupiter.api.Test;

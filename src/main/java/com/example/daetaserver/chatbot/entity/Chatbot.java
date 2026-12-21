@@ -1,4 +1,4 @@
-package com.example.daetaserver.chatbot;
+package com.example.daetaserver.chatbot.entity;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;

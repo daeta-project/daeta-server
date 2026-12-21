@@ -2,8 +2,8 @@ package com.example.daetaserver.user.service;
 
 import com.example.daetaserver.global.error.CustomException;
 import com.example.daetaserver.global.error.ErrorCode;
-import com.example.daetaserver.user.User;
-import com.example.daetaserver.user.UserRepository;
+import com.example.daetaserver.user.entity.User;
+import com.example.daetaserver.user.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 
 import org.springframework.security.oauth2.client.userinfo.DefaultOAuth2UserService;

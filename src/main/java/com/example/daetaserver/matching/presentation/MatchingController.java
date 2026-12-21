@@ -1,7 +1,7 @@
 package com.example.daetaserver.matching.presentation;
 
 import com.example.daetaserver.global.common.ResponseJson;
-import com.example.daetaserver.matching.MatchingService;
+import com.example.daetaserver.matching.service.MatchingService;
 import com.example.daetaserver.matching.presentation.dto.ReadQuestionDTO;
 import com.example.daetaserver.matching.presentation.dto.RecommendChatbotDTO;
 import com.example.daetaserver.matching.presentation.dto.ResultDTO;

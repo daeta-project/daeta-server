@@ -1,5 +1,6 @@
-package com.example.daetaserver.chatbot;
+package com.example.daetaserver.chatbot.repository;
 
+import com.example.daetaserver.chatbot.entity.Chatbot;
 import com.example.daetaserver.chatbot.presentation.dto.ChatbotProfileDTO;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;

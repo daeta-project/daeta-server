@@ -1,7 +1,7 @@
-package com.example.daetaserver.chatroom;
+package com.example.daetaserver.chat.entity;
 
-import com.example.daetaserver.chatbot.Chatbot;
-import com.example.daetaserver.user.User;
+import com.example.daetaserver.chatbot.entity.Chatbot;
+import com.example.daetaserver.user.entity.User;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Builder;

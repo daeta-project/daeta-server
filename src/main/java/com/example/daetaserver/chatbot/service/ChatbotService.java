@@ -1,6 +1,8 @@
-package com.example.daetaserver.chatbot;
+package com.example.daetaserver.chatbot.service;
 
+import com.example.daetaserver.chatbot.entity.Chatbot;
 import com.example.daetaserver.chatbot.presentation.dto.ChatbotProfileDTO;
+import com.example.daetaserver.chatbot.repository.ChatbotRepository;
 import com.example.daetaserver.global.error.CustomException;
 import com.example.daetaserver.global.error.ErrorCode;
 import lombok.RequiredArgsConstructor;

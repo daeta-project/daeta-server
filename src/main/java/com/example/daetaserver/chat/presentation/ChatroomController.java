@@ -1,9 +1,9 @@
-package com.example.daetaserver.chatroom.presentation;
+package com.example.daetaserver.chat.presentation;
 
 import com.example.daetaserver.chat.presentation.dto.ReadChatDTO;
-import com.example.daetaserver.chatroom.ChatroomService;
-import com.example.daetaserver.chatroom.presentation.dto.DeleteChatDTO;
-import com.example.daetaserver.chatroom.presentation.dto.SendMessageDTO;
+import com.example.daetaserver.chat.service.ChatroomService;
+import com.example.daetaserver.chat.presentation.dto.DeleteChatDTO;
+import com.example.daetaserver.chat.presentation.dto.SendMessageDTO;
 import com.example.daetaserver.global.common.ResponseJson;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;

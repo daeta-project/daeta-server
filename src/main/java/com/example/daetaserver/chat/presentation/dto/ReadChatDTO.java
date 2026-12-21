@@ -1,7 +1,7 @@
 package com.example.daetaserver.chat.presentation.dto;
 
-import com.example.daetaserver.chat.Chat;
-import com.example.daetaserver.chat.Sender;
+import com.example.daetaserver.chat.entity.Chat;
+import com.example.daetaserver.chat.entity.Sender;
 
 import java.time.LocalDateTime;
 

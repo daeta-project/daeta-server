@@ -1,4 +1,4 @@
-package com.example.daetaserver.user;
+package com.example.daetaserver.user.entity;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;

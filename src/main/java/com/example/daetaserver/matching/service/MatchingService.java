@@ -1,7 +1,7 @@
-package com.example.daetaserver.matching;
+package com.example.daetaserver.matching.service;
 
-import com.example.daetaserver.chatbot.Chatbot;
-import com.example.daetaserver.chatbot.ChatbotRepository;
+import com.example.daetaserver.chatbot.entity.Chatbot;
+import com.example.daetaserver.chatbot.repository.ChatbotRepository;
 import com.example.daetaserver.global.common.ClientProperties;
 import com.example.daetaserver.global.error.CustomException;
 import com.example.daetaserver.global.error.ErrorCode;
@@ -18,7 +18,6 @@ import org.springframework.stereotype.Service;
 import org.springframework.web.reactive.function.client.WebClient;
 import reactor.core.publisher.Mono;
 
-import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 import java.util.function.Function;

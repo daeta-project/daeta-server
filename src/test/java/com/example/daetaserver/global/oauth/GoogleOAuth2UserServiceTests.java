@@ -1,7 +1,7 @@
 package com.example.daetaserver.global.oauth;
 
-import com.example.daetaserver.user.User;
-import com.example.daetaserver.user.UserRepository;
+import com.example.daetaserver.user.entity.User;
+import com.example.daetaserver.user.repository.UserRepository;
 import com.example.daetaserver.user.service.GoogleOAuth2UserService;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;

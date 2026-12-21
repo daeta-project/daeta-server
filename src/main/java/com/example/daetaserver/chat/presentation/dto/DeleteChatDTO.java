@@ -1,4 +1,4 @@
-package com.example.daetaserver.chatroom.presentation.dto;
+package com.example.daetaserver.chat.presentation.dto;
 
 import java.time.LocalDateTime;
 
