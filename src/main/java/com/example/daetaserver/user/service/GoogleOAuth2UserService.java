@@ -79,15 +79,17 @@ public class GoogleOAuth2UserService
             return oAuth2User;
         } catch (CustomException e) {
 
+            ErrorCode errorCode = e.getErrorCode();
+
             OAuth2Error oauth2Error = new OAuth2Error(
-                    e.getErrorCode().name(),
-                    e.getMessage(),
+                    errorCode.name(),
+                    errorCode.getMessage(),
                     null
             );
 
             throw new OAuth2AuthenticationException(
                     oauth2Error,
-                    e.getMessage(),
+                    errorCode.getMessage(),
                     e
             );
         }
