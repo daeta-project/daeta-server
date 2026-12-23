@@ -2,13 +2,15 @@ package com.example.daetaserver.global.common;
 
 import com.example.daetaserver.global.error.ErrorCode;
 import lombok.Builder;
+import lombok.Getter;
 
 import java.util.Map;
 
+@Getter
 @Builder
 public class ResponseJson <T>{
-    T data;
     boolean success;
+    T data;
 
     public static<T> ResponseJson<T> success(T data){
         return ResponseJson.<T>builder()
